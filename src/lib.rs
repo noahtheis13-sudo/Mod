@@ -8,6 +8,7 @@ pub mod light;
 pub mod mesh;
 pub mod noise;
 pub mod palette;
+pub mod pipeline;
 pub mod proto;
 pub mod rle;
 pub mod spatial;
