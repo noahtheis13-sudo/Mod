@@ -5,7 +5,6 @@ on:
   push:
     branches:
       - "vibe/*"
-      - main
 
 env:
   SRC_REF: ${{ github.head_ref || github.ref_name }}
